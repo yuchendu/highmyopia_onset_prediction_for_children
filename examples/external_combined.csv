@@ -1,0 +1,5 @@
+eye_id,img,se_0,al,gender,age,label_y1,label_y2,label_y3
+DEMO001_R,DEMO001_R.png,-4.5,24.8,0,10,0,1,1
+DEMO001_L,DEMO001_L.png,-4.0,24.5,0,10,0,0,
+DEMO002_R,DEMO002_R.png,-5.5,25.6,1,11,1,1,1
+DEMO003_L,DEMO003_L.png,-2.0,23.5,1,9,0,0,0

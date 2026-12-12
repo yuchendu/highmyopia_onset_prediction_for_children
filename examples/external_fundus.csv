@@ -1,0 +1,5 @@
+eye_id,img,label_y1,label_y2,label_y3
+DEMO001_R,DEMO001_R.png,0,1,1
+DEMO001_L,DEMO001_L.png,0,0,
+DEMO002_R,DEMO002_R.png,1,1,1
+DEMO003_L,DEMO003_L.png,0,0,0
